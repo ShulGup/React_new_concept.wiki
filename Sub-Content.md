@@ -59,6 +59,4 @@ Instantiation:
 Classes: You can instantiate (create instances of) classes using the new keyword.
 Interfaces: Interfaces themselves cannot be instantiated. They are used as blueprints for objects but do not create actual instances.
 
-
-
-
+https://www.typescriptlang.org/docs/handbook/2/everyday-types.html#differences-between-type-aliases-and-interfaces
