@@ -1,4 +1,4 @@
-**Updating the screen **
+**Updating the screen**
 Why UseState is used?
 Often, you’ll want your component to “remember” some information and display it.
 
