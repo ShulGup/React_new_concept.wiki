@@ -10,16 +10,4 @@ JSX - React,
 Module,
 Type - strict.
 
-Example -
-function MyButton({ title }: { title: String }) {
-  return <button>{title}</button>;
-}
-
-export default function MyApp() {
-  return (
-    <div>
-      <h1>Welcome to my app</h1>
-      <MyButton title="hello" />
-    </div>
-  );
-}
+Example -https://codesandbox.io/p/sandbox/react-dev-forked-cxgdls?file=%2Fsrc%2FApp.tsx%3A1%2C1-13%2C1
