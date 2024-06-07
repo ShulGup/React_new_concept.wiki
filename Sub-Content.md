@@ -13,3 +13,9 @@ Type - strict.
 https://www.typescriptlang.org/play/?#code/JYWwDg9gTgLgBAKjgQwM5wEoFNkGN4BmUEIcA5FDvmQNwBQdBArgHb7AQtwCyAngEJMYMTgAoA3nBjAYAGyxwAvgC44k6XKyrUMKMBYBzJQEo1dOHEowmULqPMW4AHgBGQkSwB84jfMVOAejdhTk8HY3pFBiwAD0hYOAATLAJkJllCVnZOHl4AQTAwUVNxBysbOwcLJ0TgADcwx0cnAAsARk8AdSxZXBIFETgQXhRCwPbGpuc+QRCuXywAXgAiAEkyUmQ4YI9luADJ6oDahvDIuiA
 
 
+you can use an interface or type to describe the component’s props:
+https://www.typescriptlang.org/docs/handbook/2/objects.html
+
+
+
+
