@@ -40,5 +40,25 @@ let point: Point = {
 };
 
 
+**Classes and interfaces** serve different purposes in TypeScript, although there are some overlaps in functionality. 
+Here are the key differences between them:
+
+Purpose:
+Classes: Classes are used to create objects that have both properties (data) and methods (functions).
+Interfaces: Interfaces are used to define the shape or structure of an object. They don't provide implementation details or define methods.
+
+Implementation:
+Classes: Classes can provide both property definitions and method implementations. They can contain constructors, methods, and properties.
+Interfaces: Interfaces only define the structure of an object. They don't contain any implementation details. They're essentially contracts that specify what properties and methods an object must have.
+
+Extensibility:
+Classes: Classes support inheritance, meaning one class can inherit properties and methods from another class (base class).
+Interfaces: Interfaces can extend other interfaces but cannot implement or inherit from classes. They only describe the structure of an object.
+
+Instantiation:
+Classes: You can instantiate (create instances of) classes using the new keyword.
+Interfaces: Interfaces themselves cannot be instantiated. They are used as blueprints for objects but do not create actual instances.
+
+
 
 
