@@ -14,11 +14,11 @@ Always define the dataType in typescript whether it is string, number, object, a
 
 
 ### tsconfig.json: It includes 
-language - typescript/javascript
-version of language - ES6
-JSX - React
-Module
-Type - strict
+language - typescript/javascript,
+version of language - ES6,
+JSX - React,
+Module,
+Type - strict.
 
 
 
